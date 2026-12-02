@@ -34,7 +34,8 @@ export const DockButton = styled.button<{ $accent: string }>`
     white-space: nowrap;
   }
 
-  &:hover .tip {
+  &:hover .tip,
+  &:focus-visible .tip {
     opacity: 100%;
   }
 `;
@@ -60,7 +61,8 @@ const StyledProjectDock = styled.div`
     background 0.18s ease;
   z-index: 10000;
 
-  &:hover {
+  &:hover,
+  &:has(:focus-visible) {
     background: rgb(24 15 52 / 60%);
     opacity: 100%;
   }
