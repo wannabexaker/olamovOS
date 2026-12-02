@@ -36,17 +36,6 @@ export const PROJECTS: Project[] = [
     url: "https://eye.olamov.com/",
   },
   {
-    accent: "#ff2d95",
-    appId: "VCHub",
-    description:
-      "GTA VI price, stats and value-for-money database for Vice City — everything worth buying.",
-    embeddable: true,
-    icon: "/System/Icons/olamov-vchub.png",
-    name: "VC Hub",
-    tags: ["Data", "GTA VI", "Next.js"],
-    url: "https://vchub.olamov.com/",
-  },
-  {
     accent: "#b59cdc",
     appId: "Cypher",
     description:
@@ -56,6 +45,17 @@ export const PROJECTS: Project[] = [
     name: "Cypher",
     tags: ["Music", "Real-time", "Next.js"],
     url: "https://cypher.olamov.com/",
+  },
+  {
+    accent: "#cc00ff",
+    appId: "VibeCheck",
+    description:
+      "A bilingual (Greek/English) 10-question vibe check you send to someone through a personal link, with a surprise ending.",
+    embeddable: true,
+    icon: "/System/Icons/olamov-vibecheck.png",
+    name: "vibe check",
+    tags: ["Web game", "Vanilla JS", "Cloudflare Pages"],
+    url: "https://vibecheck.olamov.com/",
   },
   {
     accent: "#7c5cff",

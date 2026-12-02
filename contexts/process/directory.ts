@@ -472,15 +472,15 @@ const directory: Processes = {
     preferProcessIcon: true,
     title: "Virtual x86",
   },
-  VCHub: {
-    backgroundColor: "#101018",
+  VibeCheck: {
+    backgroundColor: "#fbf6ef",
     Component: dynamic(() => import("components/apps/ExternalApp")),
     defaultSize: {
-      height: 700,
-      width: 1000,
+      height: 660,
+      width: 900,
     },
-    icon: "/System/Icons/olamov-vchub.png",
-    title: "VC Hub",
+    icon: "/System/Icons/olamov-vibecheck.png",
+    title: "vibe check",
   },
   VideoPlayer: {
     autoSizing: true,

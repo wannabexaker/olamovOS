@@ -22,16 +22,16 @@ const CARDS = [
     tagline: "Cluster-pays slot game",
   },
   {
-    icon: "olamov-vchub.png",
-    name: "VC Hub",
-    slug: "vc-hub",
-    tagline: "GTA VI prices, stats & value",
-  },
-  {
     icon: "olamov-cypher.png",
     name: "Cypher",
     slug: "cypher",
     tagline: "Rap battle & live voting",
+  },
+  {
+    icon: "olamov-vibecheck.png",
+    name: "vibe check",
+    slug: "vibe-check",
+    tagline: "A 10-question vibe check, with a surprise ending",
   },
   {
     icon: "olamov-projects.png",

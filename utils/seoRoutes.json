@@ -85,7 +85,7 @@
     "h1": "My Projects",
     "ogImage": "/System/OG/my-projects.png",
     "title": "My Projects — Portfolio inside Olamov OS",
-    "description": "A showcase of projects built by the maker of Olamov OS — a booking SaaS, a slot game, a GTA VI tool and a rap-battle platform, each runnable right in the browser."
+    "description": "A showcase of projects built by the maker of Olamov OS — a booking SaaS, a slot game, a rap-battle platform and more, each runnable right in the browser."
   },
   {
     "path": "/apps/radevu",
@@ -108,16 +108,6 @@
     "description": "A cluster-pays slot game built with PixiJS, themed around a temple ritual with cascading wins. Play it inside Olamov OS."
   },
   {
-    "path": "/apps/vc-hub",
-    "kind": "app",
-    "app": "VCHub",
-    "category": "Project",
-    "h1": "VC Hub",
-    "ogImage": "/System/OG/vc-hub.png",
-    "title": "VC Hub — GTA VI Prices, Stats & Value | Olamov Projects",
-    "description": "VC Hub is a GTA VI price, stats and value-for-money database for Vice City. Browse it inside Olamov OS."
-  },
-  {
     "path": "/apps/cypher",
     "kind": "app",
     "app": "Cypher",
@@ -126,6 +116,16 @@
     "ogImage": "/System/OG/cypher.png",
     "title": "Cypher — Rap Battle & Live Voting | Olamov Projects",
     "description": "Cypher is a rap & hip-hop battle platform: host rooms with shareable codes, submit tracks and let the crowd vote live. Explore it inside Olamov OS."
+  },
+  {
+    "path": "/apps/vibe-check",
+    "kind": "app",
+    "app": "VibeCheck",
+    "category": "Project",
+    "h1": "vibe check",
+    "ogImage": "/System/OG/vibe-check.png",
+    "title": "vibe check — A 10-Question Vibe Check | Olamov Projects",
+    "description": "vibe check is a bilingual (Greek/English) 10-question vibe check you send to someone through a personal link, with a surprise ending. Try it inside Olamov OS."
   },
   {
     "path": "/gallery/bedroom",
