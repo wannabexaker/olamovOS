@@ -89,7 +89,7 @@ olamovOS/
 ├── utils/             — helpers and seoRoutes.json
 ├── e2e/               — Playwright tests
 ├── __tests__/         — Jest tests
-└── docs/              — deployment and file-system notes
+└── docs/              — Cloudflare Pages settings
 ```
 
 ## Notes
@@ -97,7 +97,6 @@ olamovOS/
 - Adding a project: one entry in `projects.ts`; an embeddable one also needs an `ExternalApp` entry in `contexts/process/directory.ts` and a route in `utils/seoRoutes.json`.
 - `preinstall` appends `node-options=--openssl-legacy-provider` to the user's `~/.npmrc`.
 - Files a visitor adds stay in that browser's IndexedDB; they are never uploaded.
-- How the file system and content are built: [docs/filesystem-content-strategy.md](docs/filesystem-content-strategy.md).
 
 ## License
 
