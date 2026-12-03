@@ -46,3 +46,8 @@ Windows 98 icons/
 !public/Users/Public/Start Menu/Games
 !public/Users/Public/Start Menu/Games/*.url
 !public/Users/Public/Videos
+
+# Owner's private agent instructions (kept on disk, never published)
+CLAUDE.md
+**/CLAUDE.md
+AGENTS.md
