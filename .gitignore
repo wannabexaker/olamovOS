@@ -2,8 +2,6 @@
 .swc
 certificates
 dev/
-docs/olamov-app-service-inventory.md
-docs/local/
 out
 .wrangler/state/
 next-env.d.ts
