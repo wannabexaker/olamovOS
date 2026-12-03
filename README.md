@@ -73,7 +73,7 @@ corepack yarn e2e --config playwright.olamov.config.ts --project chromium
 
 ## Deployment
 
-Every push to `main` deploys to Cloudflare Pages: build command `yarn build:cloudflare`, output directory `out`, with `NODE_VERSION=22` and `YARN_VERSION=1.22.22`. See [docs/cloudflare-pages.md](docs/cloudflare-pages.md). CI (`.github/workflows/main.yml`) runs Jest, lint, a production build, a credential scan of the build output, and Playwright on Chromium, Firefox and WebKit.
+Every push to `main` deploys to Cloudflare Pages: build command `yarn build:cloudflare`, output directory `out`, with `NODE_VERSION=22` and `YARN_VERSION=1.22.22`. CI (`.github/workflows/main.yml`) runs Jest, lint, a production build, a credential scan of the build output, and Playwright on Chromium, Firefox and WebKit.
 
 ## Project Structure
 
@@ -88,8 +88,7 @@ olamovOS/
 ├── scripts/           — build-time generators
 ├── utils/             — helpers and seoRoutes.json
 ├── e2e/               — Playwright tests
-├── __tests__/         — Jest tests
-└── docs/              — Cloudflare Pages settings
+└── __tests__/         — Jest tests
 ```
 
 ## Notes
