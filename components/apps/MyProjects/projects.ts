@@ -58,6 +58,17 @@ export const PROJECTS: Project[] = [
     url: "https://vibecheck.olamov.com/",
   },
   {
+    accent: "#cc00ff",
+    appId: "EMSpectrum",
+    description:
+      "Interactive electromagnetic-spectrum explorer, from radio to gamma rays, with zoom, bands and real-world examples.",
+    embeddable: true,
+    icon: "/System/Icons/olamov-emspectrum.png",
+    name: "EM Spectrum Explorer",
+    tags: ["Science", "WebGL", "Next.js"],
+    url: "https://emspectrum.olamov.com/",
+  },
+  {
     accent: "#7c5cff",
     appId: "FitSentry",
     description:

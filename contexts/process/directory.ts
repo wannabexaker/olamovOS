@@ -100,6 +100,16 @@ const directory: Processes = {
     singleton: true,
     title: "DX-Ball",
   },
+  EMSpectrum: {
+    backgroundColor: "#050508",
+    Component: dynamic(() => import("components/apps/ExternalApp")),
+    defaultSize: {
+      height: 660,
+      width: 900,
+    },
+    icon: "/System/Icons/olamov-emspectrum.png",
+    title: "EM Spectrum Explorer",
+  },
   Emulator: {
     backgroundColor: "#000",
     Component: dynamic(() => import("components/apps/Emulator")),

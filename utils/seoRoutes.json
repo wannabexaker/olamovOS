@@ -128,6 +128,16 @@
     "description": "vibe check is a bilingual (Greek/English) 10-question vibe check you send to someone through a personal link, with a surprise ending. Try it inside Olamov OS."
   },
   {
+    "path": "/apps/em-spectrum",
+    "kind": "app",
+    "app": "EMSpectrum",
+    "category": "Project",
+    "h1": "EM Spectrum Explorer",
+    "ogImage": "/System/OG/em-spectrum.png",
+    "title": "EM Spectrum Explorer — Radio to Gamma Rays | Olamov Projects",
+    "description": "EM Spectrum Explorer is an interactive electromagnetic-spectrum explorer, from radio to gamma rays, with zoom, bands and real-world examples. Explore it inside Olamov OS."
+  },
+  {
     "path": "/gallery/bedroom",
     "kind": "gallery",
     "url": "Users/Public/Pictures/bedroom.png",

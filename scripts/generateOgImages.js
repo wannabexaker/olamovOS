@@ -34,6 +34,12 @@ const CARDS = [
     tagline: "A 10-question vibe check, with a surprise ending",
   },
   {
+    icon: "olamov-emspectrum.png",
+    name: "EM Spectrum",
+    slug: "em-spectrum",
+    tagline: "From radio to gamma rays, interactively",
+  },
+  {
     icon: "olamov-projects.png",
     name: "My Projects",
     slug: "my-projects",
