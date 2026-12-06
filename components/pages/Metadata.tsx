@@ -64,6 +64,9 @@ const Metadata: FC = () => {
         content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, interactive-widget=resizes-content"
         name="viewport"
       />
+      {/* The desktop is already dark; stop Dark Reader from re-theming it
+          (it also strips the html::before wallpaper). */}
+      <meta content="" name="darkreader-lock" />
       <link key="canonical" href={canonical} rel="canonical" />
       <meta content={alias} name="application-name" />
       <meta key="description" content={description} name="description" />
