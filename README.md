@@ -99,4 +99,4 @@ olamovOS/
 
 ## License
 
-MIT, see [LICENSE](LICENSE) (upstream copyright, Dustin Brett). Credits in [public/CREDITS.md](public/CREDITS.md).
+MIT, see [LICENSE](LICENSE). Copyright Dustin Brett for daedalOS and Ioannis (wannabexaker) for the Olamov OS changes. Credits in [public/CREDITS.md](public/CREDITS.md).
