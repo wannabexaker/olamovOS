@@ -61,7 +61,7 @@ export const PROJECTS: Project[] = [
     accent: "#cc00ff",
     appId: "EMSpectrum",
     description:
-      "Interactive electromagnetic-spectrum explorer, from radio to gamma rays, with zoom, bands and real-world examples.",
+      "Interactive electromagnetic-spectrum explorer from radio to gamma rays, plus a Fourier Lab that adds real waves into signals.",
     embeddable: true,
     icon: "/System/Icons/olamov-emspectrum.png",
     name: "EM Spectrum Explorer",

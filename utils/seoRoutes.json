@@ -135,7 +135,7 @@
     "h1": "EM Spectrum Explorer",
     "ogImage": "/System/OG/em-spectrum.png",
     "title": "EM Spectrum Explorer — Radio to Gamma Rays | Olamov Projects",
-    "description": "EM Spectrum Explorer is an interactive electromagnetic-spectrum explorer, from radio to gamma rays, with zoom, bands and real-world examples. Explore it inside Olamov OS."
+    "description": "EM Spectrum Explorer is an interactive electromagnetic-spectrum explorer from radio to gamma rays, with zoom, bands and real-world examples, plus a Fourier Lab that adds real waves into signals. Explore it inside Olamov OS."
   },
   {
     "path": "/gallery/bedroom",
