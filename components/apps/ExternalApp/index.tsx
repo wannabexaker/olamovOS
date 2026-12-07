@@ -1,4 +1,5 @@
 import { useState } from "react";
+import LinkBar from "components/apps/ExternalApp/LinkBar";
 import StyledExternalApp from "components/apps/ExternalApp/StyledExternalApp";
 import { getProjectByAppId } from "components/apps/MyProjects/projects";
 import { type ComponentProcessProps } from "components/system/Apps/RenderComponent";
@@ -25,18 +26,23 @@ const ExternalApp: FC<ComponentProcessProps> = ({ id }) => {
 
   return (
     <StyledExternalApp>
-      {!loaded && <StyledLoading />}
-      {project ? (
-        <iframe
-          allow={IFRAME_ALLOW}
-          credentialless={supportsCredentialless ? "credentialless" : undefined}
-          onLoad={() => setLoaded(true)}
-          referrerPolicy="strict-origin-when-cross-origin"
-          src={project.url}
-          title={project.name}
-          allowFullScreen
-        />
-      ) : undefined}
+      {project && <LinkBar project={project} />}
+      <div className="content">
+        {!loaded && <StyledLoading />}
+        {project ? (
+          <iframe
+            allow={IFRAME_ALLOW}
+            credentialless={
+              supportsCredentialless ? "credentialless" : undefined
+            }
+            onLoad={() => setLoaded(true)}
+            referrerPolicy="strict-origin-when-cross-origin"
+            src={project.url}
+            title={project.name}
+            allowFullScreen
+          />
+        ) : undefined}
+      </div>
     </StyledExternalApp>
   );
 };
