@@ -2,6 +2,7 @@ import { basename, dirname } from "path";
 import { type ApiError } from "browserfs/dist/node/core/api_error";
 import { type SetStateAction, useEffect, useRef, useState } from "react";
 import { WALLPAPER_PATHS } from "components/system/Desktop/Wallpapers/constants";
+import { canAutoUseOlamovUniverse } from "components/system/Desktop/Wallpapers/OlamovUniverse/capability";
 import { getShortcutInfo } from "components/system/Files/FileEntry/functions";
 import { type SortBy } from "components/system/Files/FileManager/useSortBy";
 import { useFileSystemActions, useRootFs } from "contexts/fileSystem";
@@ -264,6 +265,16 @@ const useSessionContextState = (
           }
         } catch {
           // Ignore failure to read session
+        }
+
+        // A visitor still on the static default (never picked a wallpaper)
+        // gets the live Olamov Universe when the device can run it smoothly
+        if (
+          (!session.wallpaperImage ||
+            session.wallpaperImage === DEFAULT_WALLPAPER) &&
+          canAutoUseOlamovUniverse()
+        ) {
+          session = { ...session, wallpaperImage: "OLAMOV_UNIVERSE" };
         }
 
         const sessionWallpaperImage =

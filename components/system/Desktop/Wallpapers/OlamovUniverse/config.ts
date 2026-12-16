@@ -48,3 +48,9 @@ export const TILT_SMOOTHING = 4.5;
 
 // Longest frame step (seconds), so a stalled tab never jumps ahead
 export const MAX_FRAME_STEP = 0.1;
+
+// Frame-rate check: seconds ignored while textures upload, then the seconds
+// averaged, and the lowest average frame rate that counts as smooth
+export const GOVERNOR_WARMUP = 0.75;
+export const GOVERNOR_WINDOW = 3;
+export const MIN_FPS = 25;
