@@ -130,6 +130,10 @@ const useWallpaper = (
         faceOn: isAlt,
         speed: prefersReducedMotion ? REDUCED_MOTION_PERCENT : 1,
       };
+    } else if (wallpaperName === "OLAMOV_UNIVERSE") {
+      config = {
+        speed: prefersReducedMotion ? REDUCED_MOTION_PERCENT : 1,
+      };
     } else if (wallpaperName === "VANTA") {
       config = {
         material: {

@@ -5,6 +5,8 @@ export type GalaxyInputMessage =
 type GalaxyInputHandlers = {
   onTilt: (x: number, y: number) => void;
   onVisibility: (visible: boolean) => void;
+  // false leaves the pointer to the caller (default true)
+  pointer?: boolean;
 };
 
 const TILT_RANGE_DEGREES = 18;
@@ -33,6 +35,7 @@ const MOTION_THRESHOLD = 6;
 export const listenGalaxyInput = ({
   onTilt,
   onVisibility,
+  pointer = true,
 }: GalaxyInputHandlers): (() => void) => {
   let baseBeta: number | undefined;
   let baseGamma: number | undefined;
@@ -130,7 +133,9 @@ export const listenGalaxyInput = ({
   window.addEventListener("deviceorientation", orientationListener, {
     passive: true,
   });
-  window.addEventListener("pointermove", pointerListener, { passive: true });
+  if (pointer) {
+    window.addEventListener("pointermove", pointerListener, { passive: true });
+  }
   document.addEventListener("visibilitychange", visibilityListener, {
     passive: true,
   });

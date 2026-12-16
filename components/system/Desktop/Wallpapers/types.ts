@@ -1,6 +1,7 @@
 import { type StableDiffusionConfig } from "components/apps/StableDiffusion/types";
 import { type GalaxyConfig } from "components/system/Desktop/Wallpapers/Galaxy/config";
 import type MatrixConfig from "components/system/Desktop/Wallpapers/Matrix/config";
+import { type OlamovUniverseConfig } from "components/system/Desktop/Wallpapers/OlamovUniverse/config";
 import { type VantaWavesConfig } from "components/system/Desktop/Wallpapers/vantaWaves/types";
 import { type Size } from "components/system/Window/RndWindow/useResizable";
 import { type WallpaperFit } from "contexts/session/types";
@@ -15,6 +16,7 @@ declare global {
 
 export type WallpaperConfig =
   | Partial<GalaxyConfig>
+  | Partial<OlamovUniverseConfig>
   | Partial<StableDiffusionConfig>
   | Partial<typeof MatrixConfig>
   | Partial<VantaWavesConfig>;
